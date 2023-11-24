@@ -8,7 +8,7 @@ Detalles a tener en cuenta
 
 ### Obtener y registrar facturas
 
-   `/sell/<int:id>`
+   LINK: `/sell/<int:id>`
 
    [GET - POST]
 
@@ -54,7 +54,7 @@ Detalles a tener en cuenta
 
 ### Obtener detalle de facturas
 
-   `/<int:id>/detail/<int:id_factura>` [GET - POST]
+   LINK: `/<int:id>/detail/<int:id_factura>` [GET - POST]
 
    * GET = Devuelve detalle por id de factura     
 
