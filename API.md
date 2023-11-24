@@ -46,7 +46,7 @@ Detalles a tener en cuenta
 
 ### Obtener y actualizar factura por ID
 
-   `/<int:id>/<int:id_factura>` [GET - PUT]
+   LINK: `/<int:id>/<int:id_factura>` [GET - PUT]
 
    * GET = Devuelve los datos de factura por id
 
