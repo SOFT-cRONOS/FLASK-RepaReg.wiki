@@ -1,12 +1,12 @@
-## Links de API:
+# Links de API:
 
 Detalles a tener en cuenta
 
 * _id = id_usuario logeado para verificacion de token_ 
 
-### Facturas de ventas 
+## Facturas de ventas 
 
-Obtener y registrar facturas
+### Obtener y registrar facturas
 
    `/sell/<int:id>` [GET - POST]
 
@@ -14,7 +14,7 @@ Obtener y registrar facturas
 
    * POST = Registro de nuevas facturas
 
-Obtener y actualizar factura por ID
+### Obtener y actualizar factura por ID
 
    `/<int:id> <int:id_factura>` [GET - PUT]
 
