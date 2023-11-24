@@ -6,10 +6,19 @@ Detalles a tener en cuenta
 
 ### Facturas de ventas 
 
-* Metodos GET - POST
+Obtener y registrar facturas
 
-   `/sell/<int:id>`
+   `/sell/<int:id>` [GET - POST]
 
-* Metodos GET - PUT por id de factura
+   * GET = Devuelve todas las facturas y sus relaciones
 
-   `/<int:id> <int:id_factura>`
+   * POST = Registro de nuevas facturas
+
+Obtener y actualizar factura por ID
+
+   `/<int:id> <int:id_factura>` [GET - PUT]
+
+   * GET = Devuelve los datos de factura por id
+
+   * PUT = Actualiza los campos de factura por id
+
